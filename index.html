@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tạo spell Casio</title>
+<meta name="claude:search" content="Công cụ tạo chuỗi phím spell chữ một dòng cho máy tính Casio fx-580VN X. Người dùng gõ câu tối đa 17 ký tự, xem trước trên màn hình máy tính vẽ sẵn, rồi nhận các bước bấm phím, mỗi hàng 10 phím, và tải về PDF. Còn gọi là Casio spell generator, hack chữ Casio.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&family=VT323&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top band"><div class="in">
+<h1>Viết chữ lên Casio fx-580VN X</h1>
+<div class="lcd" id="lcd" aria-hidden="true"></div>
+<label for="txt"><span>Câu muốn viết</span><span id="cnt"></span></label>
+<input id="txt" autocomplete="off" autocapitalize="off" spellcheck="false" value="Tớ thích cậu!">
+<p id="msg" role="status"></p>
+<label class="old"><input type="checkbox" id="cu">Dùng cách cũ (có bước nhập 100 chữ số)</label>
+<div class="go"><button id="pdf">Tải PDF các bước</button><button id="clr">Bỏ hết dấu đã bấm</button></div>
+</div></header>
+<section class="note band"><div class="in">
+<p><b>Bấm nhầm mà không chắc sai ở đâu:</b> bấm SHIFT 9 3 = = rồi làm lại từ bước 1. Việc này xoá hết dữ liệu đã lưu trong máy. Cách cũ luôn xoá dữ liệu ở bước 1.</p>
+<p>Cách ngắn dựng theo ảnh mẫu “I love you”, cách cũ theo mẫu “Tớ thích cậu!” của cộng đồng Casio. Cách ngắn đã chạy được trên máy thật với “Như Quynh” (1 biến) và “Như Quỳnh” (2 biến); câu cần 3 biến và cách cũ chưa thử. Chỉ dành cho fx-580VN X, một dòng.</p>
+<p>Phím <b>×</b> là phím nhân, phím <b><i>x</i></b> nghiêng là biến x. Phím <b>▶</b> khi gõ chữ là đi qua chữ đã có sẵn.</p>
+</div></section>
+<main class="band"><div class="in" id="out"></div></main>
+<script src="script.js"></script>
+</body>
+</html>
