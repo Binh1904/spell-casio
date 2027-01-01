@@ -1,5 +1,5 @@
 /*ENGINE*/
-// Bố cục và dãy phím theo hướng dẫn 1–4 dòng của meuz-casio.vercel.app (người dùng xác nhận chạy trên máy thật).
+// Bố cục và dãy phím theo hướng dẫn 1–4f dòng của meuz-casio.vercel.app (người dùng xác nhận chạy trên máy thật).
 const L={A:'7',B:'8',C:'9',D:'(-)',E:'DMS',F:'INV'},HX={},KY={' ':'SHIFT 8 3 4'};
 // Bảng F4: hàng 1..9, cột 0..F
 ['ẠẮẰẶẤẦẨẬẼẸẾỀỂỄỆỐ','ỒỔỖỘỢỚỜỞỊỎỌỈỦŨỤỲ','Õắằặấầẩậẽẹếềểễệố','ồổỗỠƠộờởịỰỨỪỬơớƯ','ÀÁÂÃẢĂẳẵÈÉÊẺÌÍĨỳ','ĐứÒÓÔạỷừửÙÚỹỵÝỡư','àáâãảăữẫèéêẻìíĩỉ','đựòóôõỏọụùúũủýợỮ','ẲẴẪỶỸỴ'].forEach((r,i)=>[...r.normalize('NFC')].forEach((c,j)=>HX[c]='F4'+(i+1)+j.toString(16).toUpperCase()));
